@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Inicio de sesión</title>
+    <link rel="stylesheet" type="text/css" href="/static/styles.css">
+</head>
+<body>
+<div id="titulo1">
+<h1>Inicio de sesión</h1>
+</div>
+<form method="POST">
+    <div id="inputsForm1">
+    <label for="nombreUsuario">Ingresa tu nombre:</label><br>
+    <input type="text" id="nombreUsuario" name="nombreUsuario" class="barraTexto1" required><br>
+    <label for="contrasena">Ingresa tu contraseña:</label><br>
+    <input type="password" id="contrasena" name="contrasena" class="barraTexto1" required><br>
+    </div>
+    <div id="botonEnviar">
+    <input type="submit" value="Verificar" class="botonAzul">
+    </div>
+</form>
+{% if mensaje is not none %}
+<div id="botonEnviar">
+    <p>{{ mensaje }}</p>
+</div>
+{% endif %}
+</body>
+</html>
+
+
+

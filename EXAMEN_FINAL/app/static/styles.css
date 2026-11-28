@@ -1,0 +1,92 @@
+#botonInicio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+#botonEnviar {
+    display: flex;
+    flex-direction: column;
+    font-family: sans-serif;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+}
+
+.botonMorado {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #8A2BE2;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: sans-serif;
+    width: 150px;
+    text-align: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.botonVerde {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #00FF00;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: sans-serif;
+    width: 150px;
+    text-align: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.botonMorado:hover {
+    background-color: #731EC4;
+}
+
+.botonVerde:hover {
+    background-color: #00D900;
+}
+
+.botonAzul {
+    display: inline-block;
+    padding: 15px 20px;
+    background-color: #007BFF;
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    border-radius: 5px;
+    border: none;
+    font-family: sans-serif;
+    min-width: 100px;
+    text-align: center;
+    align-items: center;
+    font-weight: bold;
+}
+
+.botonAzul:hover {
+    background-color: #0056b3;
+}
+
+#inputsForm1 {
+    font-family: sans-serif;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    white-space: nowrap;
+}
+
+.barraTexto1 {
+    width: 250px;
+}
+
+#titulo1 {
+font-family: sans-serif;
+    width: 100%;
+    text-align: center;
+    font-weight: bold;
+    white-space: nowrap;
+}
